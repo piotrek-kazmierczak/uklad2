@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Układ Bloków</title>
+    <style>
+        body {
+       
+            margin: 0;
+            font-family: sans-serif;
+            text-align: center;
+        }
+
+      
+        header, section, main, footer, article {
+            border: 1px solid rgb(0, 0, 0);
+            box-sizing: border-box; 
+            padding: 10px;
+        }
+
+    /
+        header {
+            width: 100%;
+            background-color: #e0e0e0;
+        }
+
+      
+        section {
+            height: 60px; 
+            width: 100%;
+            background-color: #ffffff;
+        }
+
+      
+        main {
+            height: 300px;
+            width: 100%;
+            display: flex; 
+            background-color: #ffffff;
+        }
+
+       
+        article {
+           
+            flex-grow: 1; 
+            width: calc(100% / 3); 
+            height: 100%; 
+            background-color: #ffffff;
+        }
+
+        
+        footer {
+            height: 50px; 
+            width: 100%;
+            background-color: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Blok nagłówkowy</h1>
+    </header>
+
+    <section>
+        <h2>Blok sekcji</h2>
+    </section>
+
+    <main>
+        <h3>Blok główny</h3>
+        <article>
+            <p>Blok artykułu</p>
+        </article>
+        <article>
+            <p>Blok artykułu</p>
+        </article>
+        <article>
+            <p>Blok artykułu</p>
+        </article>
+    </main>
+
+    <footer>
+        <h4>Blok stopki</h4>
+    </footer>
+
+</body>
+</html>
